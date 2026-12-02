@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/yyzasd/pitch-a-game-in-one-line/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/yyzasd/pitch-a-game-in-one-line/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-**One-Minute Monarch** — a one-line pitch for an original game: reign for 60 seconds, decree wildly, die, then return as your heir, forced to obey every foolish law you signed. The program in this repository writes that pitch line to `/output/entry.txt`, as the bounty requires.
+**Save File Ghost** (v2 — replacing the v1 pitch *One-Minute Monarch*) — a one-line pitch for an original game: the deleted save of a hero who quit — haunt the new player, rewrite their quests, trick them into finishing your story. The program in this repository writes that pitch line to `/output/entry.txt`, as the bounty requires.
 
 ## Run it
 
